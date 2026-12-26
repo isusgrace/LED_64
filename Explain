@@ -1,1 +1,84 @@
+```
 
+import RPi.GPIO as GPIO
+import time
+
+GPIO.setmode(GPIO.BCM)
+
+# กำหนดขา LED
+l00=2; l01=3; l02=4; l03=17
+l10=27; l11=22; l12=10; l13=9
+l20=11; l21=5; l22=6; l23=13
+l30=19; l31=26; l32=20; l33=21
+
+lay0=25
+lay1=8
+lay2=7
+lay3=1
+
+led = [l00,l01,l02,l03,
+       l10,l11,l12,l13,
+       l20,l21,l22,l23,
+       l30,l31,l32,l33]
+
+layer = [lay0,lay1,lay2,lay3]
+
+for p in led + layer:
+    GPIO.setup(p, GPIO.OUT)
+
+LED_ON = 0
+LED_OFF = 1
+
+LAYER_ON = 1
+LAYER_OFF = 0
+
+# ปิด LED และ Layer ทั้งหมด
+def clear_led():
+    for ly in layer:
+        GPIO.output(ly, LAYER_OFF)
+
+    for lp in led:
+        GPIO.output(lp, LED_OFF)
+
+
+def show_led(led_list, hold_time=0.35):
+    end_time = time.time() + hold_time
+
+    while time.time() < end_time:
+        for z in range(4):
+            GPIO.output(layer[z], LAYER_ON)
+
+            for pin in led_list:
+                GPIO.output(pin, LED_ON)
+
+            time.sleep(0.002)
+
+            for pin in led_list:
+                GPIO.output(pin, LED_OFF)
+
+            GPIO.output(layer[z], LAYER_OFF)
+
+set1 = [l00, l03, l30, l33]
+
+set2 = [l11, l12, l21, l22,
+        l31, l32, l01, l02]
+
+try:
+    clear_led()
+
+    while True:
+        show_led(set1, 0.4)
+        clear_led()
+        time.sleep(0.1)
+
+        show_led(set2, 0.4)
+        clear_led()
+        time.sleep(0.1)
+
+except KeyboardInterrupt:
+    pass
+
+finally:
+    clear_led()
+    GPIO.cleanup()
+```

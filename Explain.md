@@ -114,11 +114,26 @@ GPIO.setmode(GPIO.BCM)
 เอ๊ะ! เดี๋ยวนะ แล้ว BCM กับ Physical Pin คืออะไร ? ...
 
 • BCM คือ เลขช่องสัญญาณ GPIO ภายในชิป เช่น GPIO17, GPIO27 ใช้ได้เฉพาะขาที่เป็น GPIO จริงๆ ส่วนขาไฟ 3.3V, 5V และ GND ไม่มีเลข BCM
+
 • Physical Pin คือ ลำดับขาจริงบนแถวพินของบอร์ด เช่น ขาที่ 1 ถึง 40 นับเรียงตามตำแหน่ง
 
 อะ มาต่อ ๆ
 
 ตัวอย่าง l00=2 หมายถึง LED ตำแหน่ง l00 เชื่อมต่อกับ GPIO2 ของ Raspberry Pi ผ่าน GPIO Extension Board
 
-<img width="426" height="511" alt="image" src="https://github.com/user-attachments/assets/e67764d1-4284-42a8-9e2d-8d9f458edbe1" />
+<img width="426" height="511" alt="image" src="https://github.com/user-attachments/assets/e951da4b-324e-441b-9a5b-c3bc62fcea90" />
 
+ตารางนี้เป็นการจับคู่ตามตัวแปรที่กำหนดในโค้ด ไม่ได้หมายความว่า LED ทุกดวงมีขา GPIO ของตัวเองในทั้ง 4 ชั้น เพราะ LED ที่อยู่ตำแหน่งเดียวกันของแต่ละชั้นใช้สายคอลัมน์ร่วมกัน และเลือกชั้นด้วย Layer
+
+<img width="427" height="175" alt="image" src="https://github.com/user-attachments/assets/c51bcf60-ab7e-4179-b2ec-bdb6d84daa19" />
+
+ตัวอย่างเช่น เมื่อต้องการให้ LED l00 ติดในชั้น 0 จะเปิด GPIO25 และสั่ง GPIO2 ให้เป็น LOW
+
+# อธิบายโค้ด
+# ส่วนที่ 1 เรียกใช้งาน Library
+```
+import RPi.GPIO as GPIO
+import time
+
+GPIO.setmode(GPIO.BCM)
+```

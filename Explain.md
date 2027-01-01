@@ -421,7 +421,7 @@ show_led(set2, 0.4)
 ```
 จะส่งผลให้โปรแกรมทำงานแบบนี้
 
-<img width="500" height="360" alt="image" src="https://github.com/user-attachments/assets/19ceb86f-219c-47d1-8ee7-df55cd820033" />
+<img width="600" height="360" alt="image" src="https://github.com/user-attachments/assets/19ceb86f-219c-47d1-8ee7-df55cd820033" />
 
 8 ตำแหน่งตาม set2 คือ l11, l12, l21, l22, l31, l32, l01 และ l02
 

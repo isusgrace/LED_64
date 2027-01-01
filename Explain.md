@@ -507,7 +507,7 @@ GPIO.cleanup() ทำหน้าที่คืนค่าการตั้�
 
 # ภาพประกอบเพิ่มเติม
 
-<img width="426" height="511" alt="1000206528" src="https://github.com/user-attachments/assets/00d8b01a-43bb-45e3-994e-ce2f43620081" />
+<img width="550" height="511" alt="1000206528" src="https://github.com/user-attachments/assets/00d8b01a-43bb-45e3-994e-ce2f43620081" />
 
 แผนผังเมทริกซ์ของ LED
 

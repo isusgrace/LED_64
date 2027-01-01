@@ -396,14 +396,14 @@ set1 = [l00, l03, l30, l33]
 ```
 เป็นการกำหนดให้ LED ทั้ง 4 ตำแหน่งติดพร้อมกัน
 
-<img width="426" height="511" alt="image" src="https://github.com/user-attachments/assets/bdd29b66-9db5-48e5-96a2-9dd2b9b5b2c6" />
+<img width="800" height="360" alt="image" src="https://github.com/user-attachments/assets/bdd29b66-9db5-48e5-96a2-9dd2b9b5b2c6" />
 
 ```
 show_led(set1, 0.4)
 ```
 จะส่งผลให้โปรแกรมทำงานแบบนี้
 
-<img width="426" height="511" alt="image" src="https://github.com/user-attachments/assets/bf02f8df-e710-41c9-b045-4145e8e2b6af" />
+<img width="800" height="360" alt="image" src="https://github.com/user-attachments/assets/bf02f8df-e710-41c9-b045-4145e8e2b6af" />
 
 จากนั้นวนกลับไปเริ่ม Layer 0 ใหม่ สิ่งที่เราเห็นคือ จะเห็นไฟตำแหน่งมุมทั้ง 4 มุมติดเหมือนกันทุกชั้น รวมเป็น LED 16 ดวงทั้งคิวบ์
 

@@ -103,7 +103,7 @@ finally:
          l33 คือแถว 3 หลัก 3
 แต่ ๆ ข้อสำคัญคือ ผังนี้เป็นแค่ตำแหน่ง LED ในหนึ่งชั้น ส่วน Layer เป็นตัวกำหนดว่าเรากำลังเปิดชั้นไหน
 
-<img width="600" height="511" alt="1000206525" src="https://github.com/user-attachments/assets/1fdd024c-5ab2-48ef-b373-e4a52354178b" />
+<img width="620" height="511" alt="1000206525" src="https://github.com/user-attachments/assets/1fdd024c-5ab2-48ef-b373-e4a52354178b" />
 
 🧠 หลอดไฟแต่ละดวงต่อกับ GPIO ส่วนไหนของบอร์ด ? ...
 ```

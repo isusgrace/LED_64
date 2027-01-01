@@ -88,7 +88,7 @@ finally:
 3. แต่ละชั้นมี LED 16 ดวง จัดเรียงเป็นเมทริกซ์ 4×4
 4. ใช้ขา GPIO สำหรับควบคุม LED 16 เส้น และ GPIO อีก 4 เส้นสำหรับเลือกชั้น
 
-<img width="3060" height="4080" alt="01" src="https://github.com/user-attachments/assets/c197ac8a-099f-4c08-8071-a492a221ff7f" />
+<img width="426" height="511" alt="01" src="https://github.com/user-attachments/assets/c197ac8a-099f-4c08-8071-a492a221ff7f" />
 
 🧠 ทำความเข้าใจกับตำแหน่งของหลอด LED แบบเมทริกซ์
 จากภาพ จะเห็นว่ามีตัวเลข 0–3 ทั้งแนวนอนและแนวตั้ง
@@ -103,7 +103,7 @@ finally:
          l33 คือแถว 3 หลัก 3
 แต่ ๆ ข้อสำคัญคือ ผังนี้เป็นแค่ตำแหน่ง LED ในหนึ่งชั้น ส่วน Layer เป็นตัวกำหนดว่าเรากำลังเปิดชั้นไหน
 
-<img width="4172" height="3556" alt="1000206525" src="https://github.com/user-attachments/assets/1fdd024c-5ab2-48ef-b373-e4a52354178b" />
+<img width="426" height="511" alt="1000206525" src="https://github.com/user-attachments/assets/1fdd024c-5ab2-48ef-b373-e4a52354178b" />
 
 🧠 หลอดไฟแต่ละดวงต่อกับ GPIO ส่วนไหนของบอร์ด ? ...
 ```
@@ -125,7 +125,7 @@ GPIO.setmode(GPIO.BCM)
 
 ตารางนี้เป็นการจับคู่ตามตัวแปรที่กำหนดในโค้ด ไม่ได้หมายความว่า LED ทุกดวงมีขา GPIO ของตัวเองในทั้ง 4 ชั้น เพราะ LED ที่อยู่ตำแหน่งเดียวกันของแต่ละชั้นใช้สายคอลัมน์ร่วมกัน และเลือกชั้นด้วย Layer
 
-<img width="427" height="175" alt="image" src="https://github.com/user-attachments/assets/c51bcf60-ab7e-4179-b2ec-bdb6d84daa19" />
+<img width="426" height="511" alt="image" src="https://github.com/user-attachments/assets/c51bcf60-ab7e-4179-b2ec-bdb6d84daa19" />
 
 ตัวอย่างเช่น เมื่อต้องการให้ LED l00 ติดในชั้น 0 จะเปิด GPIO25 และสั่ง GPIO2 ให้เป็น LOW
 
@@ -263,7 +263,7 @@ LAYER_OFF = 0
 ```
 ส่วนนี้กำหนดค่าที่ใช้แทนการเปิดและปิด
 
-<img width="334" height="141" alt="image" src="https://github.com/user-attachments/assets/b3a96390-5e84-4b78-8a3d-965faa056a7e" />
+<img width="426" height="511" alt="image" src="https://github.com/user-attachments/assets/b3a96390-5e84-4b78-8a3d-965faa056a7e" />
 
 # อธิบายฟังก์ชันที่ใช้ควบคุมไฟ
 
@@ -396,14 +396,14 @@ set1 = [l00, l03, l30, l33]
 ```
 เป็นการกำหนดให้ LED ทั้ง 4 ตำแหน่งติดพร้อมกัน
 
-<img width="408" height="287" alt="image" src="https://github.com/user-attachments/assets/bdd29b66-9db5-48e5-96a2-9dd2b9b5b2c6" />
+<img width="426" height="511" alt="image" src="https://github.com/user-attachments/assets/bdd29b66-9db5-48e5-96a2-9dd2b9b5b2c6" />
 
 ```
 show_led(set1, 0.4)
 ```
 จะส่งผลให้โปรแกรมทำงานแบบนี้
 
-<img width="234" height="140" alt="image" src="https://github.com/user-attachments/assets/bf02f8df-e710-41c9-b045-4145e8e2b6af" />
+<img width="426" height="511" alt="image" src="https://github.com/user-attachments/assets/bf02f8df-e710-41c9-b045-4145e8e2b6af" />
 
 จากนั้นวนกลับไปเริ่ม Layer 0 ใหม่ สิ่งที่เราเห็นคือ จะเห็นไฟตำแหน่งมุมทั้ง 4 มุมติดเหมือนกันทุกชั้น รวมเป็น LED 16 ดวงทั้งคิวบ์
 
@@ -414,14 +414,14 @@ set2 = [l11, l12, l21, l22,
 ```
 เป็นการกำหนด LED จำนวน 8 ตำแหน่งให้ติดพร้อมกัน
 
-<img width="411" height="288" alt="image" src="https://github.com/user-attachments/assets/23109d9b-adfe-446c-be5f-71581413777e" />
+<img width="426" height="511" alt="image" src="https://github.com/user-attachments/assets/23109d9b-adfe-446c-be5f-71581413777e" />
 
 ```
 show_led(set2, 0.4)
 ```
 จะส่งผลให้โปรแกรมทำงานแบบนี้
 
-<img width="241" height="144" alt="image" src="https://github.com/user-attachments/assets/19ceb86f-219c-47d1-8ee7-df55cd820033" />
+<img width="426" height="511" alt="image" src="https://github.com/user-attachments/assets/19ceb86f-219c-47d1-8ee7-df55cd820033" />
 
 8 ตำแหน่งตาม set2 คือ l11, l12, l21, l22, l31, l32, l01 และ l02
 
@@ -507,10 +507,10 @@ GPIO.cleanup() ทำหน้าที่คืนค่าการตั้�
 
 # ภาพประกอบเพิ่มเติม
 
-<img width="1318" height="1373" alt="1000206528" src="https://github.com/user-attachments/assets/00d8b01a-43bb-45e3-994e-ce2f43620081" />
+<img width="426" height="511" alt="1000206528" src="https://github.com/user-attachments/assets/00d8b01a-43bb-45e3-994e-ce2f43620081" />
 
 แผนผังเมทริกซ์ของ LED
 
-<img width="1367" height="1749" alt="1000206527" src="https://github.com/user-attachments/assets/1983f156-5f37-42a3-8892-efeaeed3ac51" />
+<img width="426" height="511" alt="1000206527" src="https://github.com/user-attachments/assets/1983f156-5f37-42a3-8892-efeaeed3ac51" />
 
 Raspberry Pi 40 Pin T-Type GPIO Expansion Board Blue PCB T-Cobbler Breakout Adapter

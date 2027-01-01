@@ -125,7 +125,7 @@ GPIO.setmode(GPIO.BCM)
 
 ตารางนี้เป็นการจับคู่ตามตัวแปรที่กำหนดในโค้ด ไม่ได้หมายความว่า LED ทุกดวงมีขา GPIO ของตัวเองในทั้ง 4 ชั้น เพราะ LED ที่อยู่ตำแหน่งเดียวกันของแต่ละชั้นใช้สายคอลัมน์ร่วมกัน และเลือกชั้นด้วย Layer
 
-<img width="650" height="511" alt="image" src="https://github.com/user-attachments/assets/c51bcf60-ab7e-4179-b2ec-bdb6d84daa19" />
+<img width="650" height="400" alt="image" src="https://github.com/user-attachments/assets/c51bcf60-ab7e-4179-b2ec-bdb6d84daa19" />
 
 ตัวอย่างเช่น เมื่อต้องการให้ LED l00 ติดในชั้น 0 จะเปิด GPIO25 และสั่ง GPIO2 ให้เป็น LOW
 

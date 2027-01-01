@@ -504,3 +504,13 @@ finally:
 ไม่ว่าจะหยุดโปรแกรมด้วย Ctrl+C หรือออกจากส่วน try โปรแกรมจะพยายามปิดไฟทั้งหมดก่อนคืนค่าขา GPIO
 
 GPIO.cleanup() ทำหน้าที่คืนค่าการตั้งค่าขา GPIO ที่โปรแกรมใช้งาน
+
+# ภาพประกอบเพิ่มเติม
+
+<img width="1318" height="1373" alt="1000206528" src="https://github.com/user-attachments/assets/00d8b01a-43bb-45e3-994e-ce2f43620081" />
+
+แผนผังเมทริกซ์ของ LED
+
+<img width="1367" height="1749" alt="1000206527" src="https://github.com/user-attachments/assets/1983f156-5f37-42a3-8892-efeaeed3ac51" />
+
+Raspberry Pi 40 Pin T-Type GPIO Expansion Board Blue PCB T-Cobbler Breakout Adapter

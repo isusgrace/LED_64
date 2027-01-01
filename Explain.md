@@ -90,7 +90,6 @@ finally:
 
 <img width="3060" height="4080" alt="01" src="https://github.com/user-attachments/assets/c197ac8a-099f-4c08-8071-a492a221ff7f" />
 
-
 🧠 ทำความเข้าใจกับตำแหน่งของหลอด LED แบบเมทริกซ์
 จากภาพ จะเห็นว่ามีตัวเลข 0–3 ทั้งแนวนอนและแนวตั้ง
 เราจะใช้ตัวเลขสองหลักในการระบุตำแหน่งหลอดไฟ
@@ -105,3 +104,21 @@ finally:
 แต่ ๆ ข้อสำคัญคือ ผังนี้เป็นแค่ตำแหน่ง LED ในหนึ่งชั้น ส่วน Layer เป็นตัวกำหนดว่าเรากำลังเปิดชั้นไหน
 
 <img width="4172" height="3556" alt="1000206525" src="https://github.com/user-attachments/assets/1fdd024c-5ab2-48ef-b373-e4a52354178b" />
+
+🧠 หลอดไฟแต่ละดวงต่อกับ GPIO ส่วนไหนของบอร์ด ? ...
+```
+GPIO.setmode(GPIO.BCM)
+```
+หมายความว่าใช้หมายเลข GPIO แบบ BCM ไม่ใช่หมายเลขขาแบบ Physical Pin
+
+เอ๊ะ! เดี๋ยวนะ แล้ว BCM กับ Physical Pin คืออะไร ? ...
+
+• BCM คือ เลขช่องสัญญาณ GPIO ภายในชิป เช่น GPIO17, GPIO27 ใช้ได้เฉพาะขาที่เป็น GPIO จริงๆ ส่วนขาไฟ 3.3V, 5V และ GND ไม่มีเลข BCM
+• Physical Pin คือ ลำดับขาจริงบนแถวพินของบอร์ด เช่น ขาที่ 1 ถึง 40 นับเรียงตามตำแหน่ง
+
+อะ มาต่อ ๆ
+
+ตัวอย่าง l00=2 หมายถึง LED ตำแหน่ง l00 เชื่อมต่อกับ GPIO2 ของ Raspberry Pi ผ่าน GPIO Extension Board
+
+<img width="426" height="511" alt="image" src="https://github.com/user-attachments/assets/e67764d1-4284-42a8-9e2d-8d9f458edbe1" />
+

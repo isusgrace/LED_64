@@ -403,7 +403,7 @@ show_led(set1, 0.4)
 ```
 จะส่งผลให้โปรแกรมทำงานแบบนี้
 
-<img width="500" height="360" alt="image" src="https://github.com/user-attachments/assets/bf02f8df-e710-41c9-b045-4145e8e2b6af" />
+<img width="600" height="360" alt="image" src="https://github.com/user-attachments/assets/bf02f8df-e710-41c9-b045-4145e8e2b6af" />
 
 จากนั้นวนกลับไปเริ่ม Layer 0 ใหม่ สิ่งที่เราเห็นคือ จะเห็นไฟตำแหน่งมุมทั้ง 4 มุมติดเหมือนกันทุกชั้น รวมเป็น LED 16 ดวงทั้งคิวบ์
 
